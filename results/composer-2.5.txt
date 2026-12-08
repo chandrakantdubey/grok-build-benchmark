@@ -1,0 +1,15 @@
+test_capacity_limit (__main__.Benchmark.test_capacity_limit) ... ok
+test_concurrency (__main__.Benchmark.test_concurrency) ... ok
+test_exhaustion (__main__.Benchmark.test_exhaustion) ... ok
+test_initial_capacity (__main__.Benchmark.test_initial_capacity) ... ok
+test_invalid_capacity (__main__.Benchmark.test_invalid_capacity) ... ok
+test_invalid_refill_rate (__main__.Benchmark.test_invalid_refill_rate) ... ok
+test_invalid_token_count (__main__.Benchmark.test_invalid_token_count) ... ok
+test_multiple_tokens (__main__.Benchmark.test_multiple_tokens) ... ok
+test_partial_refill (__main__.Benchmark.test_partial_refill) ... ok
+test_rejection_preserves_tokens (__main__.Benchmark.test_rejection_preserves_tokens) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.022s
+
+OK
